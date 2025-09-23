@@ -1,7 +1,17 @@
-import Image from "next/image";
+import { Collection, Hero, OurBrands, Season } from '@/modules'
+import NewArrivals from '@/modules/arrivals/NewArrivals'
+import React from 'react'
 
-export default function Home() {
+const Home = () => {
   return (
- <h1>hello</h1>
-  );
+    <main>
+      <Hero/>
+      <Season/>
+      <Collection/>
+      <NewArrivals/>
+      <OurBrands/>
+    </main>
+  )
 }
+
+export default Home
