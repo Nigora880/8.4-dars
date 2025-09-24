@@ -24,34 +24,7 @@ const Season  = () => {
           <p className="text-[16px] text-[#D0D0D0]">{product.price}</p>
          </div>
       ))}
-     {/* <div className="flex flex-col">
-      
-      <Image className='mx-auto py-[55px] px-[22px]' src={"/watch.png"} alt='watch img' width={215} height={214} priority/>
-      </div>
-      <h2 className='font-normal text-[18px] text-white pt-[22px]'>Louis XVI ATHOS</h2>
-      <p className='text-[16px] text-[#D0D0D0]'>165 000 руб.  </p>
-      </div>
-
-      <div className="flex flex-col">
-       <div className="w-[200px] h-[270px] bg-[#191B1C]">
-      <Image className='mx-auto py-[55px] px-[22px]' src={"/watch.png"} alt='watch img' width={215} height={214} priority/>
-      </div>
-      <h2 className='font-normal text-[18px] text-white pt-[22px]'>Louis XVI ATHOS</h2>
-      <p className='text-[16px] text-[#D0D0D0]'>165 000 руб.  </p>
-      </div>
-
-      <div className="flex flex-col">
-       <div className="w-[200px] h-[270px] bg-[#191B1C]">
-      <Image className='mx-auto py-[55px] px-[22px]' src={"/watch.png"} alt='watch img' width={215} height={214} priority/>
-      </div>
-      <h2 className='font-normal text-[18px] text-white pt-[22px]'>Louis XVI ATHOS</h2>
-      <p className='text-[16px] text-[#D0D0D0]'>165 000 руб.  </p>*/}
-      
-
      </div> 
-
-
-
   </div>
   <div className="season-section w-full h-full"></div>
 

@@ -14,7 +14,6 @@ const CollectionContent:FC<({content:{description:string}})> = ({content}) => {
               <p className='font-normal text-[14px] text-center justify-center items-center mx-auto px-[160px] text-white'>{content.description}</p>
         </div>
         </div>
-
     </section>
   )
 }

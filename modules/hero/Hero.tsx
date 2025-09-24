@@ -2,7 +2,7 @@ import React from 'react'
 import HeroContent from './HeroContent'
 
 async function getHeroContent(){
-  const res = await fetch("http://localhost:400/hero", {
+  const res = await fetch("http://localhost:4000/hero", {
     next: {revalidate:60} ,
   });
   return res.json();

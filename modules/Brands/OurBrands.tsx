@@ -9,6 +9,8 @@ const OurBrands = () => {
         <Image src={"/Brend-img.png"} alt="brends img" width={255} height={94}/>
         <Image src={"/Brend-img.png"} alt="brends img" width={255} height={94}/>
         <Image src={"/Brend-img.png"} alt="brends img" width={255} height={94}/>
+        <Image src={"/Brend-img.png"} alt="brends img" width={255} height={94}/>
+
         </div>
      </div>
   )
